@@ -156,6 +156,9 @@ La API también acepta el plato en JSON con una URL externa en `imagen`; así ca
 
 ## Deploy
 
+- Sitio: https://final-ah-lizaso-garcia.vercel.app
+- API: https://final-ah-lizaso-garcia-api.onrender.com/api
+
 - **Back** en Render (Web Service): root `back`, build `npm install`, start `npm start`.
   Las variables (`MONGO_URI` de Atlas, `DB_NAME`, `JWT_SECRET`) se cargan en el panel de Render, no hay `.env`.
 - **Front** en Vercel: root `front`, framework Vite, variable `VITE_API_URL=https://<api-en-render>/api`.
