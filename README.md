@@ -1,4 +1,4 @@
-# Bodegón Don Ramón — Parcial 2 (Aplicaciones Híbridas)
+# Bodegón Don Ramón — Final (Aplicaciones Híbridas)
 
 Aplicación **full stack MERN** (MongoDB, Express, React, Node) para el Bodegón Don Ramón.
 Continúa el parcial 1: la carta del bodegón ahora es una **API REST** separada y un **frontend en React**.
@@ -10,7 +10,7 @@ Continúa el parcial 1: la carta del bodegón ahora es una **API REST** separada
 ## Estructura
 
 ```
-parcial2-ah-lizaso-garcia/
+final-ah-lizaso-garcia/
 ├── back/                    API REST (Express + MongoDB)
 │   ├── main.js              arranca el servidor y registra los routers
 │   ├── seed.js              carga datos de ejemplo

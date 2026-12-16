@@ -1,7 +1,7 @@
 {
   "name": "bodegon-api",
   "version": "2.0.0",
-  "description": "Parcial 2 - Aplicaciones Híbridas: API REST del Bodegón Don Ramón (usuarios, platos y reseñas)",
+  "description": "Final - Aplicaciones Híbridas: API REST del Bodegón Don Ramón (usuarios, platos y reseñas)",
   "main": "main.js",
   "type": "module",
   "scripts": {

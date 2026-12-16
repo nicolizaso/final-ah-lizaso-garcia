@@ -17,7 +17,7 @@ export default function Layout() {
                 <Outlet />
             </main>
             <footer className="pie">
-                <div className="container">Bodegón Don Ramón · Parcial 2 Aplicaciones Híbridas</div>
+                <div className="container">Bodegón Don Ramón · Final Aplicaciones Híbridas</div>
             </footer>
         </>
     )
