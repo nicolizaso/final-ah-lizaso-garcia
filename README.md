@@ -152,7 +152,7 @@ Desde el panel, el admin sube la foto como archivo. En el back:
 
 Si al editar se sube otra foto, la anterior se borra del disco. Al eliminar un plato también se borra su foto. Si los datos del plato no pasan la validación, la foto recién subida también se borra.
 
-La API también acepta el plato en JSON con una URL externa en `imagen`; así carga el seed sus fotos, que son de Wikimedia Commons.
+La API también acepta el plato en JSON con una URL externa en `imagen`; así carga el seed sus fotos. Son fotos de Wikimedia Commons, copiadas en `front/public/platos/` y servidas desde el sitio en Vercel: Wikimedia bloquea por un rato (error 429) cuando se piden muchas fotos juntas directo de su servidor.
 
 ## Deploy
 
@@ -166,4 +166,4 @@ La API también acepta el plato en JSON con una URL externa en `imagen`; así ca
 - **Base** en MongoDB Atlas. Para cargar los datos: poner la URI de Atlas en `back/.env` y correr `npm run seed`.
 
 En el plan gratis de Render el servidor se duerme a los 15 minutos sin uso (tarda ~1 minuto en despertar)
-y las fotos subidas a `uploads/` se pierden cuando se reinicia. Las fotos del seed son links externos, así que no se pierden.
+y las fotos subidas a `uploads/` se pierden cuando se reinicia. Las fotos del seed están en el front (Vercel), así que no se pierden.

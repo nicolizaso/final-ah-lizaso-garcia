@@ -8,7 +8,7 @@
       "para compartir"
     ],
     "link": "https://www.youtube.com/results?search_query=receta+Provoleta",
-    "imagen": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Provoleta_con_cazuela_%28porci%C3%B3n%29.jpg",
+    "imagen": "https://final-ah-lizaso-garcia.vercel.app/platos/provoleta.jpg",
     "seccion": "entradas"
   },
   {
@@ -19,7 +19,7 @@
       "de la casa"
     ],
     "link": "https://www.youtube.com/results?search_query=receta+Empanadas+de+carne+cortada+a+cuchillo",
-    "imagen": "https://upload.wikimedia.org/wikipedia/commons/7/71/Empanadas_de_carne_cortada_a_cuchillo.jpg",
+    "imagen": "https://final-ah-lizaso-garcia.vercel.app/platos/empanadas-de-carne-cortada-a-cuchillo.jpg",
     "seccion": "entradas"
   },
   {
@@ -31,7 +31,7 @@
       "de la casa"
     ],
     "link": "https://www.youtube.com/results?search_query=receta+Milanesa+napolitana",
-    "imagen": "https://upload.wikimedia.org/wikipedia/commons/9/92/Milanesa_napolitana_con_pur%C3%A9_de_papas_%28presentaci%C3%B3n%29.jpg",
+    "imagen": "https://final-ah-lizaso-garcia.vercel.app/platos/milanesa-napolitana.jpg",
     "seccion": "minutas"
   },
   {
@@ -44,7 +44,7 @@
       "para compartir"
     ],
     "link": "https://www.youtube.com/results?search_query=receta+Tortilla+de+papas",
-    "imagen": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Tortilla_de_papas_argentina_casera.jpg",
+    "imagen": "https://final-ah-lizaso-garcia.vercel.app/platos/tortilla-de-papas.jpg",
     "seccion": "minutas"
   },
   {
@@ -55,7 +55,7 @@
       "de la casa"
     ],
     "link": "https://www.youtube.com/results?search_query=receta+Sorrentinos+de+jam%C3%B3n+y+queso",
-    "imagen": "https://upload.wikimedia.org/wikipedia/commons/9/98/Sorrentinos_argentinos_de_jam%C3%B3n_y_queso_%28presentaci%C3%B3n%29.jpg",
+    "imagen": "https://final-ah-lizaso-garcia.vercel.app/platos/sorrentinos-de-jamon-y-queso.jpg",
     "seccion": "pastas"
   },
   {
@@ -66,7 +66,7 @@
       "veggie"
     ],
     "link": "https://www.youtube.com/results?search_query=receta+%C3%91oquis+de+papa",
-    "imagen": "https://upload.wikimedia.org/wikipedia/commons/2/26/%C3%91oqui_argentino_%28plato%29.jpg",
+    "imagen": "https://final-ah-lizaso-garcia.vercel.app/platos/noquis-de-papa.jpg",
     "seccion": "pastas"
   },
   {
@@ -78,7 +78,7 @@
       "de la casa"
     ],
     "link": "https://www.youtube.com/results?search_query=receta+Flan+casero+con+dulce+de+leche",
-    "imagen": "https://upload.wikimedia.org/wikipedia/commons/9/96/Flan_con_dulce_de_leche.jpg",
+    "imagen": "https://final-ah-lizaso-garcia.vercel.app/platos/flan-casero-con-dulce-de-leche.jpg",
     "seccion": "postres"
   },
   {
@@ -89,7 +89,7 @@
       "veggie"
     ],
     "link": "https://www.youtube.com/results?search_query=receta+Panqueque+de+manzana",
-    "imagen": "https://upload.wikimedia.org/wikipedia/commons/2/25/Cr%C3%AApes_%C3%A0_Lannion_%2882817%29.jpg",
+    "imagen": "https://final-ah-lizaso-garcia.vercel.app/platos/panqueque-de-manzana.jpg",
     "seccion": "postres"
   },
   {
@@ -100,7 +100,7 @@
       "aperitivo"
     ],
     "link": "https://www.youtube.com/results?search_query=receta+Verm%C3%BA+con+soda",
-    "imagen": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Vermouth_-_MG.jpg",
+    "imagen": "https://final-ah-lizaso-garcia.vercel.app/platos/vermu-con-soda.jpg",
     "seccion": "bebidas"
   },
   {
@@ -111,7 +111,7 @@
       "para compartir"
     ],
     "link": "https://www.youtube.com/results?search_query=receta+Ping%C3%BCino+de+vino+tinto",
-    "imagen": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Jarra_%22ping%C3%BCino%22_para_%22vino_de_mesa%22.jpg",
+    "imagen": "https://final-ah-lizaso-garcia.vercel.app/platos/pinguino-de-vino-tinto.jpg",
     "seccion": "bebidas"
   }
 ]
